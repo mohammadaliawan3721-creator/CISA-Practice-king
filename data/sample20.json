@@ -1,0 +1,658 @@
+[
+ {
+  "id": "DB-D1-0006",
+  "location": "DOMAIN_BANK",
+  "domain": 1,
+  "subdomain": "1A",
+  "section": "1.1",
+  "topic": "IS Audit Standards, Guidelines, Functions and Codes of Ethics",
+  "task_statement": "T2: Conduct audits per IS audit standards and a risk-based strategy",
+  "concept": "Confidentiality of audit information",
+  "concept_angle": "Responding to an informal request from an authority",
+  "difficulty": "application",
+  "stem": "During an audit of a hotel chain, an IS auditor collects access logs that contain guest details. A police officer telephones and asks the auditor to email the logs to support an inquiry. The officer mentions no court order or other legal basis, and says that a local hotel manager has no objection. Which of the following is the BEST response by the IS auditor?",
+  "options": {
+   "A": "Send the logs because the request comes from a public official",
+   "B": "Send the logs because the hotel manager has no objection",
+   "C": "Send the logs after deleting the entries that seem irrelevant",
+   "D": "Withhold the logs until a legal duty to disclose is confirmed"
+  },
+  "correct": "D",
+  "rationale_correct": "The code of ethics requires information obtained during an audit to be kept private unless a legal authority requires its disclosure. No such requirement has been shown. The auditor should have it confirmed through proper channels before releasing anything.",
+  "rationale_wrong": {
+   "A": "An official's informal request does not by itself show that disclosure is legally required.",
+   "B": "A local manager's lack of objection is not legal authority to release guest details.",
+   "C": "A partial release still discloses confidential information without an established legal basis."
+  },
+  "book_reference": "Chapter 1 / 1.1.3 ISACA Code of Professional Ethics / p. 32",
+  "source_confidence": "IN BOOK",
+  "tags": [
+   "code of ethics",
+   "confidentiality",
+   "disclosure"
+  ]
+ },
+ {
+  "id": "DB-D1-0061",
+  "location": "DOMAIN_BANK",
+  "domain": 1,
+  "subdomain": "1A",
+  "section": "1.3",
+  "topic": "Risk-Based Audit Planning",
+  "task_statement": "T1: Plan an audit to determine whether information systems are protected, controlled and valuable",
+  "concept": "Weighted risk scoring",
+  "concept_angle": "Calculating which system has the highest weighted score",
+  "difficulty": "analysis",
+  "stem": "An IS auditor scores four systems from 1 (low risk) to 5 (high risk) for technical complexity, control weakness and potential financial loss. Financial loss has a weight of three, and the other factors have a weight of one. The scores, in that order, are: payroll 5, 4, 2; trading 2, 3, 5; archive 4, 5, 1; intranet 5, 5, 1. Which of the following systems should be audited FIRST?",
+  "options": {
+   "A": "The payroll system",
+   "B": "The intranet system",
+   "C": "The archive system",
+   "D": "The trading system"
+  },
+  "correct": "D",
+  "rationale_correct": "With the weights applied, trading scores 2 + 3 + 15 = 20. Payroll scores 15, intranet 13 and archive 12. Risk values are compared and audits scheduled in that order, so trading comes first even though its unweighted total is not the highest.",
+  "rationale_wrong": {
+   "A": "Payroll ties for the highest unweighted total (11), but its weighted score is only 15.",
+   "B": "Intranet ties for the highest unweighted total (11), but its weighted score is only 13.",
+   "C": "Archive has the lowest weighted score (12) because its potential loss is small."
+  },
+  "book_reference": "Chapter 1 / 1.3.5 IS Audit Risk Assessment Techniques / p. 42",
+  "source_confidence": "IN BOOK",
+  "tags": [
+   "scoring system",
+   "weighting",
+   "audit prioritization"
+  ]
+ },
+ {
+  "id": "DB-D1-0116",
+  "location": "DOMAIN_BANK",
+  "domain": 1,
+  "subdomain": "1B",
+  "section": "1.5",
+  "topic": "Audit Project Management",
+  "task_statement": "T3: Apply project management methodologies to the audit process",
+  "concept": "Agile audit: preserving objectivity",
+  "concept_angle": "Judging whether daily collaboration impairs the auditor",
+  "difficulty": "analysis",
+  "stem": "An external reviewer questions an Agile audit of a logistics firm. Auditees attended daily meetings, supplied expertise and discussed each finding. In one case they asked for a finding to be removed, but the auditors examined the evidence and kept it. No auditor has worked in the area or has a personal interest in it. Which of the following is the BEST conclusion about the objectivity of the auditors?",
+  "options": {
+   "A": "Objectivity was impaired because auditees joined the daily meetings",
+   "B": "Objectivity was preserved because the auditors kept the final decision",
+   "C": "Objectivity was impaired because findings were shared before the report",
+   "D": "Objectivity was preserved because auditees agreed with every finding"
+  },
+  "correct": "B",
+  "rationale_correct": "Agile differs from the traditional approach but does not in itself compromise objectivity. Impairment would come from conflicts of interest, and none exists here. The auditors stayed skeptical and decided on the evidence when they were challenged.",
+  "rationale_wrong": {
+   "A": "Customer participation in daily meetings is a normal part of Agile and is not a conflict of interest.",
+   "C": "Sharing findings as they emerge is an intended feature of the approach.",
+   "D": "The auditees disputed one finding, and their agreement would not be proof of objectivity."
+  },
+  "book_reference": "Chapter 1 / 1.5.6 Agile Auditing / p. 59",
+  "source_confidence": "IN BOOK",
+  "tags": [
+   "Agile auditing",
+   "objectivity",
+   "professional skepticism"
+  ]
+ },
+ {
+  "id": "DB-D1-0171",
+  "location": "DOMAIN_BANK",
+  "domain": 1,
+  "subdomain": "1B",
+  "section": "1.8",
+  "topic": "Audit Data Analytics",
+  "task_statement": "T6: Use data analytics tools to enhance audit processes",
+  "concept": "Validating the acquired data set",
+  "concept_angle": "Diagnosing a gap in an extract that reconciles",
+  "difficulty": "analysis",
+  "stem": "For an audit of the full calendar year, an IS auditor receives an extract of warehouse movements. Record totals agree with the control report produced with the extract, and every field named in the scope is present. Numeric and date fields hold valid values. The earliest movement is dated 1 April, although the warehouse operated all year. Which of the following is the MOST likely conclusion?",
+  "options": {
+   "A": "The extract omits fields that were defined in the scope",
+   "B": "The extract does not cover the period under audit",
+   "C": "The extract contains character errors in date fields",
+   "D": "The extract is reliable because its totals reconcile"
+  },
+  "correct": "B",
+  "rationale_correct": "Validation includes checking that the time period of the data meets the scope and purpose of the audit. Movements from January to March are absent even though the warehouse was active, so the data is not sufficient for a full-year test.",
+  "rationale_wrong": {
+   "A": "All of the fields named in the scope are present.",
+   "C": "The date fields were checked and hold valid values.",
+   "D": "The control report was produced with the extract, so both can share the same missing months."
+  },
+  "book_reference": "Chapter 1 / 1.8 Audit Data Analytics / p. 66",
+  "source_confidence": "IN BOOK",
+  "tags": [
+   "data validation",
+   "time period",
+   "completeness"
+  ]
+ },
+ {
+  "id": "DB-D2-0006",
+  "location": "DOMAIN_BANK",
+  "domain": 2,
+  "subdomain": "2A",
+  "section": "2.1",
+  "topic": "Laws, Regulations and Industry Standards",
+  "task_statement": "T11: Evaluate management of IT policies and practices, including compliance",
+  "concept": "Prevention of similar offenses",
+  "concept_angle": "Identifying what is missing after an offense was handled",
+  "difficulty": "analysis",
+  "stem": "An employee of a telephone operator used an export function to steal customer records and sell them. The company dismissed the employee, notified the police and informed its board within two days. Six weeks later, the IS auditor finds that the export function is unchanged and that other staff in the same role can use it without review. Which of the following is the GREATEST remaining concern?",
+  "options": {
+   "A": "The employee may challenge the dismissal",
+   "B": "The police may take months to close the case",
+   "C": "The board may ask for more detailed reports",
+   "D": "A similar offense could be committed by others"
+  },
+  "correct": "D",
+  "rationale_correct": "When an offense is detected, the enterprise should respond suitably and also act promptly to prevent similar ones. The response was quick, but the weakness that made the theft possible is still open. The exposure therefore continues.",
+  "rationale_wrong": {
+   "A": "A dispute with one former employee matters less than an open path to repeat the theft.",
+   "B": "The length of the investigation is outside the company's control and does not leave data exposed.",
+   "C": "Further reporting may be useful, but it does not remove the open exposure."
+  },
+  "book_reference": "Chapter 2 / 2.1.1 Impact of Laws, Regulations and Industry Standards on IS Audit / p. 94",
+  "source_confidence": "IN BOOK",
+  "tags": [
+   "offense response",
+   "prevention",
+   "root cause"
+  ]
+ },
+ {
+  "id": "DB-D2-0061",
+  "location": "DOMAIN_BANK",
+  "domain": 2,
+  "subdomain": "2A",
+  "section": "2.3",
+  "topic": "IT Policies, Standards, Procedures and Guidelines",
+  "task_statement": "T11: Evaluate management of IT policies and practices, including compliance",
+  "concept": "Practice that differs from documented procedures",
+  "concept_angle": "Predicting the effect when many new employees join",
+  "difficulty": "application",
+  "stem": "A call center's written procedure for resetting customer passwords requires two identity checks. An IS auditor observes six experienced agents, who all use a newer method that they consider safer. The newer method is not written down anywhere. The call center plans to hire forty agents next month. Which of the following is the MOST LIKELY result if nothing is changed?",
+  "options": {
+   "A": "Password resets will be stopped until rules are agreed",
+   "B": "New agents will reset passwords in different ways",
+   "C": "Customers will be asked to reset their own passwords",
+   "D": "Experienced agents will return to the written method"
+  },
+  "correct": "B",
+  "rationale_correct": "When practice departs from the documented procedure, the work may be done inconsistently, and new employees make this more likely. Some new agents may follow the document while others copy their colleagues.",
+  "rationale_wrong": {
+   "A": "The work continues today despite the mismatch, so there is no reason to expect a stop.",
+   "C": "The mismatch affects how agents do the task and does not move the task to customers.",
+   "D": "Nothing in the situation would cause the experienced agents to give up a method they prefer."
+  },
+  "book_reference": "Chapter 2 / 2.3.3 Procedures / p. 120",
+  "source_confidence": "IN BOOK",
+  "tags": [
+   "procedures",
+   "consistency",
+   "onboarding"
+  ]
+ },
+ {
+  "id": "DB-D2-0116",
+  "location": "DOMAIN_BANK",
+  "domain": 2,
+  "subdomain": "2A",
+  "section": "2.6",
+  "topic": "Data Privacy Program and Principles",
+  "task_statement": "T30: Evaluate the privacy program",
+  "concept": "Informed consent process",
+  "concept_angle": "Evaluating signatures that were not backed by dialog",
+  "difficulty": "analysis",
+  "stem": "A research clinic holds a signed form for every participant in a long-term study. In interviews, participants say that nobody answered their questions and that later changes in the use of their data were never explained. The study director argues that the signatures prove valid consent. Which of the following is the BEST evaluation by the IS auditor?",
+  "options": {
+   "A": "Consent is weak because no regulator approved the form",
+   "B": "Consent is weak because ongoing dialog was missing",
+   "C": "Consent is valid until a participant files a complaint",
+   "D": "Consent is valid because each participant has signed"
+  },
+  "correct": "B",
+  "rationale_correct": "Informed consent is a continuing exchange of information between the enterprise and the individual. A signature by itself may not prove that the process was adequate, and here questions and later changes were not dealt with.",
+  "rationale_wrong": {
+   "A": "Approval of the form by a regulator is not what makes consent informed.",
+   "C": "The absence of a complaint does not make the process adequate.",
+   "D": "A signed form alone may not establish an adequate consent process."
+  },
+  "book_reference": "Chapter 2 / 2.6.1 Privacy Documentation (Consent Form) / p. 129",
+  "source_confidence": "IN BOOK",
+  "tags": [
+   "informed consent",
+   "consent form",
+   "data subjects"
+  ]
+ },
+ {
+  "id": "DB-D2-0171",
+  "location": "DOMAIN_BANK",
+  "domain": 2,
+  "subdomain": "2B",
+  "section": "2.8",
+  "topic": "IT Resource Management",
+  "task_statement": "T27: Evaluate IT operations and maintenance practices",
+  "concept": "Job rotation",
+  "concept_angle": "Choosing one practice for two related personnel weaknesses",
+  "difficulty": "analysis",
+  "stem": "One operator has run the batch jobs of a utility company alone for nine years. The operator takes annual leave, but only two jobs run in that period, and a colleague starts them from written steps. An IS auditor reports two concerns: irregular acts could stay unnoticed, and nobody else has gained the operator's skills. Management wants one practice that addresses both. Which of the following is BEST?",
+  "options": {
+   "A": "Requiring the operator to take annual leave at a fixed time",
+   "B": "Rotating the operator's tasks among several staff members",
+   "C": "Offering the operator a pay increase linked to long service",
+   "D": "Asking the operator to record all the tasks in more detail"
+  },
+  "correct": "B",
+  "rationale_correct": "Job rotation puts different people in the task, so irregularities may be noticed and the same person is not always in control. It also spreads experience and so reduces dependence on a key employee.",
+  "rationale_wrong": {
+   "A": "Leave is already taken and covers few jobs, so it gives little detection and spreads no skill.",
+   "C": "A retention measure keeps the operator in place and leaves both concerns unchanged.",
+   "D": "Better notes may help a successor, but they do not put another person in a position to notice irregular acts."
+  },
+  "book_reference": "Chapter 2 / 2.8.4 Human Resource Management (Required Vacations) / p. 140",
+  "source_confidence": "IN BOOK",
+  "tags": [
+   "job rotation",
+   "key person risk",
+   "fraud"
+  ]
+ },
+ {
+  "id": "DB-D3-0006",
+  "location": "DOMAIN_BANK",
+  "domain": 3,
+  "subdomain": "3A",
+  "section": "3.1",
+  "topic": "Project Governance and Management",
+  "task_statement": "T12: Evaluate IT resource and project management",
+  "concept": "Objectives of portfolio management",
+  "concept_angle": "Choosing how to share scarce staff among projects",
+  "difficulty": "application",
+  "stem": "Five projects at an energy company compete for the same two integration specialists. Each project manager can show that extra time from the specialists would improve that project's own result. The portfolio group asks an IS auditor which principle should guide the allocation. Which of the following is the BEST principle?",
+  "options": {
+   "A": "Allocate them where the whole portfolio gains the most",
+   "B": "Give each of the five projects an equal share of time",
+   "C": "Allocate them to the project with the largest budget",
+   "D": "Serve the projects in the order in which they started"
+  },
+  "correct": "A",
+  "rationale_correct": "Portfolio management aims to optimize the results of the portfolio, not of each project alone. It also covers setting priorities and coordinating resources, so the specialists should go where the overall result is best.",
+  "rationale_wrong": {
+   "B": "Equal shares look fair but ignore priorities and the effect on the overall result.",
+   "C": "Budget size does not show where the specialists add the most value to the enterprise.",
+   "D": "Start order is easy to apply but has no link to priority or to the total benefit."
+  },
+  "book_reference": "Chapter 3 / 3.1.6 Project Management Office / p. 175",
+  "source_confidence": "IN BOOK",
+  "tags": [
+   "portfolio",
+   "resource allocation"
+  ]
+ },
+ {
+  "id": "DB-D3-0061",
+  "location": "DOMAIN_BANK",
+  "domain": 3,
+  "subdomain": "3A",
+  "section": "3.3",
+  "topic": "System Development Methodologies",
+  "task_statement": "T21: Evaluate controls across the systems development life cycle",
+  "concept": "Pair programming in agile projects",
+  "concept_angle": "Recognizing the purpose of two people working on the same code",
+  "difficulty": "recall",
+  "stem": "An IS auditor is reviewing an agile project at a publishing house. Two developers always sit together and write the same part of the program. The finance manager believes that this doubles the cost of the work and asks the IS auditor why the method includes it. Which of the following is the PRIMARY purpose of this practice?",
+  "options": {
+   "A": "Separating coding from approval duties",
+   "B": "Sharing knowledge and checking quality",
+   "C": "Shortening the length of each iteration",
+   "D": "Replacing user testing of the software"
+  },
+  "correct": "B",
+  "rationale_correct": "Some agile methods ask two people to code together. This spreads knowledge that is not written down and gives an immediate check on the quality of the work.",
+  "rationale_wrong": {
+   "A": "Both people write the code, so no separate approval role is created.",
+   "C": "The length of an iteration is fixed in advance and is not the reason for working in pairs.",
+   "D": "Users still need to confirm that the software meets their needs."
+  },
+  "book_reference": "Chapter 3 / 3.3.5 Software Development Methods / p. 200",
+  "source_confidence": "IN BOOK",
+  "tags": [
+   "agile",
+   "pair programming"
+  ]
+ },
+ {
+  "id": "DB-D3-0116",
+  "location": "DOMAIN_BANK",
+  "domain": 3,
+  "subdomain": "3A",
+  "section": "3.4",
+  "topic": "Control Identification and Design",
+  "task_statement": "T14: Determine whether ownership of IT risk, controls and standards is defined",
+  "concept": "Direct back-end data fixes",
+  "concept_angle": "Weighing strong application controls against database updates",
+  "difficulty": "analysis",
+  "stem": "An IS auditor tests the front-end controls of a loan system and finds no exceptions. In interviews, support staff mention that they correct loan balances in the database about 40 times a month at the request of branches. The requests come by telephone, and the database keeps no record of who asked. Which of the following is the BEST conclusion?",
+  "options": {
+   "A": "The good front-end results are enough to rely on loan balances",
+   "B": "The good front-end results cannot be relied on for loan balances",
+   "C": "The front-end controls should be redesigned by the support staff",
+   "D": "The front-end tests should be repeated with a much larger sample"
+  },
+  "correct": "B",
+  "rationale_correct": "Application controls are only as good as the controls over updates made directly in the database. These corrections bypass the front end and lack business authorization, so the balances may be wrong even though the application works well.",
+  "rationale_wrong": {
+   "A": "Clean front-end results say nothing about balances that are changed outside the application.",
+   "C": "No fault was found in the front end, and the weakness lies in the database corrections.",
+   "D": "A larger sample would test the same front end and would still miss the direct updates."
+  },
+  "book_reference": "Chapter 3 / 3.4.1 Application Controls / p. 222",
+  "source_confidence": "IN BOOK",
+  "tags": [
+   "back-end fixes",
+   "database",
+   "reliance on controls"
+  ]
+ },
+ {
+  "id": "DB-D3-0171",
+  "location": "DOMAIN_BANK",
+  "domain": 3,
+  "subdomain": "3B",
+  "section": "3.7",
+  "topic": "System Migration, Infrastructure Deployment and Data Conversion",
+  "task_statement": "T24: Evaluate processes that support end users",
+  "concept": "Acceptance of data loss in conversion",
+  "concept_angle": "Identifying who must agree to unconverted records",
+  "difficulty": "application",
+  "stem": "During conversion at a publishing house, 140 old subscriber records could not be moved because key fields were empty. The project manager judged the loss to be minor, noted it in the project diary and continued. An IS auditor finds the note while reviewing the conversion file. Which of the following should the auditor recommend as the BEST action?",
+  "options": {
+   "A": "Obtain written confirmation of the loss from the developers",
+   "B": "Obtain formal acceptance of the loss from user management",
+   "C": "Accept the note because the number of lost records is small",
+   "D": "Enter estimated values so that the records can be converted"
+  },
+  "correct": "B",
+  "rationale_correct": "Any data lost in conversion should be minimal and formally accepted by user management. The users own the data and can judge what the missing records mean to the business.",
+  "rationale_wrong": {
+   "A": "Developers can explain the failure but cannot accept a loss of business data.",
+   "C": "A small number does not remove the need for the data owners to agree to it.",
+   "D": "Invented values would damage integrity by placing unsupported data in the system."
+  },
+  "book_reference": "Chapter 3 / 3.7 System Migration, Infrastructure Deployment and Data Conversion / p. 233",
+  "source_confidence": "IN BOOK",
+  "tags": [
+   "data loss",
+   "user management",
+   "formal acceptance"
+  ]
+ },
+ {
+  "id": "DB-D4-0006",
+  "location": "DOMAIN_BANK",
+  "domain": 4,
+  "subdomain": "4A",
+  "section": "4.1",
+  "topic": "IT Components",
+  "task_statement": "T27: Evaluate IT operations and maintenance practices",
+  "concept": "Hardware availability reports",
+  "concept_angle": "Recognizing the report that shows excessive downtime",
+  "difficulty": "recall",
+  "stem": "Users at a customs agency complain that a shared computer is often out of service during working hours. The IS auditor wants evidence of when the machine was operating and usable over the last quarter before discussing causes with operations staff. Which of the following reports would be the BEST source?",
+  "options": {
+   "A": "The availability report",
+   "B": "The hardware error report",
+   "C": "The asset management report",
+   "D": "The utilization report"
+  },
+  "correct": "A",
+  "rationale_correct": "This report shows the periods in which a computer was running and usable. It therefore gives direct evidence of whether downtime was excessive.",
+  "rationale_wrong": {
+   "B": "It identifies component failures, but does not measure the time the machine was usable.",
+   "C": "It lists equipment connected to the network and gives no operating times.",
+   "D": "It shows how heavily processors, channels and storage were used, not when service was missing."
+  },
+  "book_reference": "Chapter 4 / 4.1.6 Hardware Maintenance Program / p. 272",
+  "source_confidence": "IN BOOK",
+  "tags": [
+   "hardware monitoring",
+   "availability"
+  ]
+ },
+ {
+  "id": "DB-D4-0061",
+  "location": "DOMAIN_BANK",
+  "domain": 4,
+  "subdomain": "4A",
+  "section": "4.6",
+  "topic": "Systems Availability and Capacity Management",
+  "task_statement": "T11: Evaluate management of IT policies and practices, including compliance",
+  "concept": "System software selection",
+  "concept_angle": "Judging a selection made with uneven criteria",
+  "difficulty": "analysis",
+  "stem": "A city council received three proposals for system software. The first was scored on cost and reliability, the second on cost alone, and the third on support and training. The second was chosen. It fits the enterprise architecture, meets the stated requirements and comes from a financially stable vendor. Which of the following should be the IS auditor's GREATEST concern?",
+  "options": {
+   "A": "The proposals were not compared on an equal basis",
+   "B": "The chosen product may not suit the architecture",
+   "C": "The vendor may be unable to support the product",
+   "D": "The number of proposals was too small to be valid"
+  },
+  "correct": "A",
+  "rationale_correct": "The same selection criteria should be applied to every proposal. Here each one was judged on different points, so the council cannot show that the choice was the best one. The facts given remove the doubts about fit and vendor stability.",
+  "rationale_wrong": {
+   "B": "The product is stated to fit the enterprise architecture.",
+   "C": "The vendor is financially stable, and nothing suggests weak support.",
+   "D": "Three proposals may be enough; the way they were judged is the weakness."
+  },
+  "book_reference": "Chapter 4 / 4.6.2 Operating Systems / p. 281",
+  "source_confidence": "IN BOOK",
+  "tags": [
+   "system software",
+   "selection criteria",
+   "procurement"
+  ]
+ },
+ {
+  "id": "DB-D4-0116",
+  "location": "DOMAIN_BANK",
+  "domain": 4,
+  "subdomain": "4A",
+  "section": "4.11",
+  "topic": "Database Management",
+  "task_statement": "T28: Evaluate database management practices",
+  "concept": "Database checkpoints",
+  "concept_angle": "Limiting rework after a failure in a long job stream",
+  "difficulty": "application",
+  "stem": "A telecom company's nightly job stream updates its database for seven hours. When the server failed in the sixth hour, the whole stream had to be started again from the beginning, and branches opened late. The backup itself was complete and usable. Which of the following should the IS auditor recommend to BEST reduce such rework?",
+  "options": {
+   "A": "Keep a second copy of the backup at another office",
+   "B": "Reorganize the database before the stream begins",
+   "C": "Set checkpoints at suitable stages of the job stream",
+   "D": "Limit the staff who can start the nightly job stream"
+  },
+  "correct": "C",
+  "rationale_correct": "Checkpoints placed at suitable points let processing restart from the last one after a failure. This reduces both lost data and the effort of recovery. The problem was the restart position, not the quality of the backup.",
+  "rationale_wrong": {
+   "A": "The existing backup was usable, so a second copy would not shorten the rerun.",
+   "B": "Reorganization recovers unused space and does not provide a restart point.",
+   "D": "The failure came from the server, not from an unauthorized start."
+  },
+  "book_reference": "Chapter 4 / 4.11.3 Database Controls / p. 306",
+  "source_confidence": "IN BOOK",
+  "tags": [
+   "checkpoints",
+   "restart",
+   "job stream"
+  ]
+ },
+ {
+  "id": "DB-D4-0171",
+  "location": "DOMAIN_BANK",
+  "domain": 4,
+  "subdomain": "4B",
+  "section": "4.15",
+  "topic": "Business Continuity Plan",
+  "task_statement": "T16: Evaluate the ability to continue business operations",
+  "concept": "Content of a crisis announcement",
+  "concept_angle": "Choosing the safest wording for a first public message",
+  "difficulty": "analysis",
+  "stem": "A hospital network has lost its appointment system. The outage is four hours old, engineers suspect a power unit, and some patients have already asked for compensation. The communications office has drafted four versions of the first public message and asks the IS auditor which one follows good practice for a developing incident. Which of the following is the BEST version?",
+  "options": {
+   "A": "We accept liability and will compensate every patient",
+   "B": "We are investigating the event and will share the results",
+   "C": "We regret that our old booking system has let you down",
+   "D": "We have found a power fault and are replacing the unit"
+  },
+  "correct": "B",
+  "rationale_correct": "A first announcement should say that an investigation has started and that results will be reported. It should not give causes, accept liability or blame a system or process.",
+  "rationale_wrong": {
+   "A": "Liability should not be assumed in a public announcement.",
+   "C": "Blaming the system is not advised and invites further doubt about the enterprise.",
+   "D": "The cause is only suspected at this stage, and an early message should not state causes."
+  },
+  "book_reference": "Chapter 4 / 4.15.2 Disasters and Other Disruptive Events / p. 323",
+  "source_confidence": "IN BOOK",
+  "tags": [
+   "crisis announcement",
+   "liability",
+   "public relations"
+  ]
+ },
+ {
+  "id": "DB-D5-0006",
+  "location": "DOMAIN_BANK",
+  "domain": 5,
+  "subdomain": "5A",
+  "section": "5.1",
+  "topic": "Information Asset Security Policies, Frameworks, Standards and Guidelines",
+  "task_statement": "T37: Evaluate the information security program",
+  "concept": "Business-driven information security policy",
+  "concept_angle": "Finding why a sound policy no longer serves the enterprise",
+  "difficulty": "analysis",
+  "stem": "A furniture retailer closed most of its stores last year and now earns 80 percent of its income online. Its security policy is signed by the chief executive and deals mainly with store alarms and cash registers. Which of the following should be the IS auditor's GREATEST concern?",
+  "options": {
+   "A": "The policy does not get reviewed at sufficiently short intervals",
+   "B": "The policy does not reach the employees who must follow it",
+   "C": "The policy does not have the visible support of management",
+   "D": "The policy does not support the current business objectives"
+  },
+  "correct": "D",
+  "rationale_correct": "The purpose of information security is to support and extend what the business is trying to achieve, so the policy should follow business objectives. The retailer has moved online while its policy still protects a store-based business.",
+  "rationale_wrong": {
+   "A": "The interval may deserve attention, but the harm lies in content that no longer fits the business.",
+   "B": "Nothing suggests poor distribution, and wider distribution would not make the content relevant.",
+   "C": "The chief executive signed the policy, so support from the top is present."
+  },
+  "book_reference": "Chapter 5 / 5.1.1 Information Asset Security Policies, Procedures and Guidelines / p. 358",
+  "source_confidence": "IN BOOK",
+  "tags": [
+   "business alignment",
+   "policy review",
+   "strategy change"
+  ]
+ },
+ {
+  "id": "DB-D5-0061",
+  "location": "DOMAIN_BANK",
+  "domain": 5,
+  "subdomain": "5A",
+  "section": "5.4",
+  "topic": "Network and Endpoint Security",
+  "task_statement": "T38: Evaluate the threat and vulnerability management program",
+  "concept": "Miniature fragment attack",
+  "concept_angle": "Setting a firewall against split packets",
+  "difficulty": "application",
+  "stem": "A penetration tester sent an attack through a packet filtering firewall by splitting it into very small pieces. The firewall checked the first piece and let the rest pass. The rules for addresses and ports were correct, and the firewall software was up to date. Which change would BEST counter this technique?",
+  "options": {
+   "A": "Drop every packet that carries an internal source address",
+   "B": "Drop every packet for which IP fragmentation is enabled",
+   "C": "Drop every packet that arrives outside of business hours",
+   "D": "Drop every packet that sets its own route to the network"
+  },
+  "correct": "B",
+  "rationale_correct": "The attack relies on the firewall examining only the first piece and passing the remainder. Dropping all packets that use fragmentation removes this opening.",
+  "rationale_wrong": {
+   "A": "This counters address spoofing from outside, not the splitting of packets.",
+   "C": "The technique works at any time of day, so a time limit would not counter it.",
+   "D": "This counters source routing, in which the sender chooses a path around the firewall."
+  },
+  "book_reference": "Chapter 5 / 5.4.12 Firewalls / p. 424",
+  "source_confidence": "IN BOOK",
+  "tags": [
+   "packet filtering",
+   "fragmentation"
+  ]
+ },
+ {
+  "id": "DB-D5-0116",
+  "location": "DOMAIN_BANK",
+  "domain": 5,
+  "subdomain": "5A",
+  "section": "5.8",
+  "topic": "Cloud and Virtualized Environments",
+  "task_statement": "T19: Evaluate IT vendor selection and contract management",
+  "concept": "Reviewing the cloud service agreement",
+  "concept_angle": "Tracing uncovered duties back to an unclear contract",
+  "difficulty": "analysis",
+  "stem": "Six months after a manufacturer moved to a cloud provider, server images were found without updates for five months. The IT team believed the provider installed them, while the provider believed the opposite. Both sides have skilled staff and working tools, and the contract is silent on the subject. Which of the following would have been MOST effective in preventing this?",
+  "options": {
+   "A": "Training the team in the latest methods of cloud security",
+   "B": "Buying additional tools for installing the updates faster",
+   "C": "Reviewing the service agreement for unclear security duties",
+   "D": "Choosing a provider with a longer history in the market"
+  },
+  "correct": "C",
+  "rationale_correct": "Security duties differ by provider and service model, so the agreement should be studied to find grey areas that need clarification. That review would have shown that nobody had been assigned the updates.",
+  "rationale_wrong": {
+   "A": "The staff were skilled, so knowledge was not the cause of the missing updates.",
+   "B": "Working tools existed. The updates failed because no party believed it had the duty.",
+   "D": "Experience does not settle who must do what when the contract is silent."
+  },
+  "book_reference": "Chapter 5 / 5.8.8 The Shared Responsibility Model (SRM Best Practices) / p. 473",
+  "source_confidence": "IN BOOK",
+  "tags": [
+   "service agreement",
+   "shared responsibility",
+   "contract review"
+  ]
+ },
+ {
+  "id": "DB-D5-0171",
+  "location": "DOMAIN_BANK",
+  "domain": 5,
+  "subdomain": "5B",
+  "section": "5.13",
+  "topic": "Security Monitoring Logs, Tools and Techniques",
+  "task_statement": "T34: Evaluate the log management program",
+  "concept": "Neural network intrusion detection",
+  "concept_angle": "Distinguishing detection types by how they learn",
+  "difficulty": "recall",
+  "stem": "A vendor presents a detection product to a city council. It watches the general patterns of traffic, stores them in a database and refines its own view of normal activity over time, without staff defining this in advance. The IS auditor wants to classify the product correctly. Which of the following types is the BEST match?",
+  "options": {
+   "A": "Neural network",
+   "B": "Host-based",
+   "C": "Statistical-based",
+   "D": "Signature-based"
+  },
+  "correct": "A",
+  "rationale_correct": "A neural network system monitors general patterns of activity and builds a database from them. It resembles the statistical model but adds the ability to learn by itself.",
+  "rationale_wrong": {
+   "B": "Host-based describes where the monitoring takes place, not how the product learns.",
+   "C": "A statistical-based system needs a comprehensive definition of expected behavior and does not learn by itself.",
+   "D": "A signature-based system compares activity with stored patterns of known intrusions."
+  },
+  "book_reference": "Chapter 5 / 5.13.2 Intrusion Detection Systems / p. 524",
+  "source_confidence": "IN BOOK",
+  "tags": [
+   "neural network",
+   "IDS types",
+   "self-learning"
+  ]
+ }
+]

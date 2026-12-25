@@ -1,0 +1,542 @@
+[
+ {
+  "section": "1.1",
+  "domain": 1,
+  "subdomain": "1A",
+  "topic": "IS Audit Standards, Guidelines, Functions and Codes of Ethics",
+  "page_start": 31,
+  "page_end": 34,
+  "weight": 1.67
+ },
+ {
+  "section": "1.2",
+  "domain": 1,
+  "subdomain": "1A",
+  "topic": "Types of Audits, Assessments and Reviews",
+  "page_start": 34,
+  "page_end": 38,
+  "weight": 1.67
+ },
+ {
+  "section": "1.3",
+  "domain": 1,
+  "subdomain": "1A",
+  "topic": "Risk-Based Audit Planning",
+  "page_start": 38,
+  "page_end": 43,
+  "weight": 2.0
+ },
+ {
+  "section": "1.4",
+  "domain": 1,
+  "subdomain": "1A",
+  "topic": "Types of Controls and Considerations",
+  "page_start": 43,
+  "page_end": 51,
+  "weight": 2.17
+ },
+ {
+  "section": "1.5",
+  "domain": 1,
+  "subdomain": "1B",
+  "topic": "Audit Project Management",
+  "page_start": 53,
+  "page_end": 60,
+  "weight": 2.33
+ },
+ {
+  "section": "1.6",
+  "domain": 1,
+  "subdomain": "1B",
+  "topic": "Audit Testing and Sampling Methodology",
+  "page_start": 60,
+  "page_end": 63,
+  "weight": 1.67
+ },
+ {
+  "section": "1.7",
+  "domain": 1,
+  "subdomain": "1B",
+  "topic": "Audit Evidence Collection Techniques",
+  "page_start": 63,
+  "page_end": 66,
+  "weight": 1.5
+ },
+ {
+  "section": "1.8",
+  "domain": 1,
+  "subdomain": "1B",
+  "topic": "Audit Data Analytics",
+  "page_start": 66,
+  "page_end": 73,
+  "weight": 2.33
+ },
+ {
+  "section": "1.9",
+  "domain": 1,
+  "subdomain": "1B",
+  "topic": "Reporting and Communication Techniques",
+  "page_start": 73,
+  "page_end": 77,
+  "weight": 1.83
+ },
+ {
+  "section": "1.10",
+  "domain": 1,
+  "subdomain": "1B",
+  "topic": "Quality Assurance and Improvement of the Audit Process",
+  "page_start": 77,
+  "page_end": 77,
+  "weight": 0.83
+ },
+ {
+  "section": "2.1",
+  "domain": 2,
+  "subdomain": "2A",
+  "topic": "Laws, Regulations and Industry Standards",
+  "page_start": 93,
+  "page_end": 95,
+  "weight": 1.0
+ },
+ {
+  "section": "2.2",
+  "domain": 2,
+  "subdomain": "2A",
+  "topic": "Organizational Structure, IT Governance and IT Strategy",
+  "page_start": 95,
+  "page_end": 117,
+  "weight": 3.33
+ },
+ {
+  "section": "2.3",
+  "domain": 2,
+  "subdomain": "2A",
+  "topic": "IT Policies, Standards, Procedures and Guidelines",
+  "page_start": 117,
+  "page_end": 121,
+  "weight": 1.5
+ },
+ {
+  "section": "2.4",
+  "domain": 2,
+  "subdomain": "2A",
+  "topic": "Enterprise Architecture and Considerations",
+  "page_start": 121,
+  "page_end": 122,
+  "weight": 0.67
+ },
+ {
+  "section": "2.5",
+  "domain": 2,
+  "subdomain": "2A",
+  "topic": "Enterprise Risk Management",
+  "page_start": 122,
+  "page_end": 127,
+  "weight": 1.67
+ },
+ {
+  "section": "2.6",
+  "domain": 2,
+  "subdomain": "2A",
+  "topic": "Data Privacy Program and Principles",
+  "page_start": 127,
+  "page_end": 131,
+  "weight": 1.67
+ },
+ {
+  "section": "2.7",
+  "domain": 2,
+  "subdomain": "2A",
+  "topic": "Data Governance and Classification",
+  "page_start": 131,
+  "page_end": 135,
+  "weight": 1.5
+ },
+ {
+  "section": "2.8",
+  "domain": 2,
+  "subdomain": "2B",
+  "topic": "IT Resource Management",
+  "page_start": 137,
+  "page_end": 143,
+  "weight": 1.83
+ },
+ {
+  "section": "2.9",
+  "domain": 2,
+  "subdomain": "2B",
+  "topic": "IT Vendor Management",
+  "page_start": 143,
+  "page_end": 150,
+  "weight": 2.17
+ },
+ {
+  "section": "2.10",
+  "domain": 2,
+  "subdomain": "2B",
+  "topic": "IT Performance Monitoring and Reporting",
+  "page_start": 150,
+  "page_end": 155,
+  "weight": 1.67
+ },
+ {
+  "section": "2.11",
+  "domain": 2,
+  "subdomain": "2B",
+  "topic": "Quality Assurance and Quality Management of IT",
+  "page_start": 155,
+  "page_end": 156,
+  "weight": 1.0
+ },
+ {
+  "section": "3.1",
+  "domain": 3,
+  "subdomain": "3A",
+  "topic": "Project Governance and Management",
+  "page_start": 169,
+  "page_end": 184,
+  "weight": 2.17
+ },
+ {
+  "section": "3.2",
+  "domain": 3,
+  "subdomain": "3A",
+  "topic": "Business Case and Feasibility Analysis",
+  "page_start": 184,
+  "page_end": 186,
+  "weight": 0.67
+ },
+ {
+  "section": "3.3",
+  "domain": 3,
+  "subdomain": "3A",
+  "topic": "System Development Methodologies",
+  "page_start": 186,
+  "page_end": 216,
+  "weight": 3.17
+ },
+ {
+  "section": "3.4",
+  "domain": 3,
+  "subdomain": "3A",
+  "topic": "Control Identification and Design",
+  "page_start": 216,
+  "page_end": 223,
+  "weight": 1.67
+ },
+ {
+  "section": "3.5",
+  "domain": 3,
+  "subdomain": "3B",
+  "topic": "System Readiness and Implementation Testing",
+  "page_start": 225,
+  "page_end": 232,
+  "weight": 1.5
+ },
+ {
+  "section": "3.6",
+  "domain": 3,
+  "subdomain": "3B",
+  "topic": "Implementation Configuration and Release Management",
+  "page_start": 232,
+  "page_end": 233,
+  "weight": 0.67
+ },
+ {
+  "section": "3.7",
+  "domain": 3,
+  "subdomain": "3B",
+  "topic": "System Migration, Infrastructure Deployment and Data Conversion",
+  "page_start": 233,
+  "page_end": 239,
+  "weight": 1.33
+ },
+ {
+  "section": "3.8",
+  "domain": 3,
+  "subdomain": "3B",
+  "topic": "Postimplementation Review",
+  "page_start": 239,
+  "page_end": 240,
+  "weight": 0.83
+ },
+ {
+  "section": "4.1",
+  "domain": 4,
+  "subdomain": "4A",
+  "topic": "IT Components",
+  "page_start": 253,
+  "page_end": 274,
+  "weight": 3.33
+ },
+ {
+  "section": "4.2",
+  "domain": 4,
+  "subdomain": "4A",
+  "topic": "IT Asset Management",
+  "page_start": 274,
+  "page_end": 274,
+  "weight": 0.67
+ },
+ {
+  "section": "4.3",
+  "domain": 4,
+  "subdomain": "4A",
+  "topic": "Job Scheduling and Production Process Automation",
+  "page_start": 274,
+  "page_end": 276,
+  "weight": 0.83
+ },
+ {
+  "section": "4.4",
+  "domain": 4,
+  "subdomain": "4A",
+  "topic": "System Interfaces",
+  "page_start": 276,
+  "page_end": 277,
+  "weight": 1.0
+ },
+ {
+  "section": "4.5",
+  "domain": 4,
+  "subdomain": "4A",
+  "topic": "End-User Computing and Shadow IT",
+  "page_start": 277,
+  "page_end": 279,
+  "weight": 1.0
+ },
+ {
+  "section": "4.6",
+  "domain": 4,
+  "subdomain": "4A",
+  "topic": "Systems Availability and Capacity Management",
+  "page_start": 279,
+  "page_end": 286,
+  "weight": 2.0
+ },
+ {
+  "section": "4.7",
+  "domain": 4,
+  "subdomain": "4A",
+  "topic": "Problem and Incident Management",
+  "page_start": 286,
+  "page_end": 290,
+  "weight": 1.5
+ },
+ {
+  "section": "4.8",
+  "domain": 4,
+  "subdomain": "4A",
+  "topic": "IT Change, Configuration and Patch Management",
+  "page_start": 290,
+  "page_end": 294,
+  "weight": 1.33
+ },
+ {
+  "section": "4.9",
+  "domain": 4,
+  "subdomain": "4A",
+  "topic": "Operational Log Management",
+  "page_start": 294,
+  "page_end": 298,
+  "weight": 1.67
+ },
+ {
+  "section": "4.10",
+  "domain": 4,
+  "subdomain": "4A",
+  "topic": "IT Service Level Management",
+  "page_start": 298,
+  "page_end": 300,
+  "weight": 1.17
+ },
+ {
+  "section": "4.11",
+  "domain": 4,
+  "subdomain": "4A",
+  "topic": "Database Management",
+  "page_start": 300,
+  "page_end": 307,
+  "weight": 1.67
+ },
+ {
+  "section": "4.12",
+  "domain": 4,
+  "subdomain": "4B",
+  "topic": "Business Impact Analysis",
+  "page_start": 309,
+  "page_end": 311,
+  "weight": 1.33
+ },
+ {
+  "section": "4.13",
+  "domain": 4,
+  "subdomain": "4B",
+  "topic": "System and Operational Resilience",
+  "page_start": 311,
+  "page_end": 313,
+  "weight": 1.17
+ },
+ {
+  "section": "4.14",
+  "domain": 4,
+  "subdomain": "4B",
+  "topic": "Data Backup, Storage and Restoration",
+  "page_start": 313,
+  "page_end": 320,
+  "weight": 2.0
+ },
+ {
+  "section": "4.15",
+  "domain": 4,
+  "subdomain": "4B",
+  "topic": "Business Continuity Plan",
+  "page_start": 320,
+  "page_end": 335,
+  "weight": 3.0
+ },
+ {
+  "section": "4.16",
+  "domain": 4,
+  "subdomain": "4B",
+  "topic": "Disaster Recovery Plans",
+  "page_start": 335,
+  "page_end": 344,
+  "weight": 2.33
+ },
+ {
+  "section": "5.1",
+  "domain": 5,
+  "subdomain": "5A",
+  "topic": "Information Asset Security Policies, Frameworks, Standards and Guidelines",
+  "page_start": 357,
+  "page_end": 365,
+  "weight": 1.33
+ },
+ {
+  "section": "5.2",
+  "domain": 5,
+  "subdomain": "5A",
+  "topic": "Physical and Environmental Controls",
+  "page_start": 365,
+  "page_end": 373,
+  "weight": 1.5
+ },
+ {
+  "section": "5.3",
+  "domain": 5,
+  "subdomain": "5A",
+  "topic": "Identity and Access Management",
+  "page_start": 373,
+  "page_end": 409,
+  "weight": 3.17
+ },
+ {
+  "section": "5.4",
+  "domain": 5,
+  "subdomain": "5A",
+  "topic": "Network and Endpoint Security",
+  "page_start": 409,
+  "page_end": 434,
+  "weight": 2.67
+ },
+ {
+  "section": "5.5",
+  "domain": 5,
+  "subdomain": "5A",
+  "topic": "Data Loss Prevention",
+  "page_start": 434,
+  "page_end": 440,
+  "weight": 1.17
+ },
+ {
+  "section": "5.6",
+  "domain": 5,
+  "subdomain": "5A",
+  "topic": "Data Encryption",
+  "page_start": 440,
+  "page_end": 454,
+  "weight": 1.83
+ },
+ {
+  "section": "5.7",
+  "domain": 5,
+  "subdomain": "5A",
+  "topic": "Public Key Infrastructure",
+  "page_start": 454,
+  "page_end": 459,
+  "weight": 1.17
+ },
+ {
+  "section": "5.8",
+  "domain": 5,
+  "subdomain": "5A",
+  "topic": "Cloud and Virtualized Environments",
+  "page_start": 459,
+  "page_end": 475,
+  "weight": 2.0
+ },
+ {
+  "section": "5.9",
+  "domain": 5,
+  "subdomain": "5A",
+  "topic": "Mobile, Wireless and Internet of Things Devices",
+  "page_start": 475,
+  "page_end": 492,
+  "weight": 2.17
+ },
+ {
+  "section": "5.10",
+  "domain": 5,
+  "subdomain": "5B",
+  "topic": "Security Awareness Training and Programs",
+  "page_start": 493,
+  "page_end": 498,
+  "weight": 1.17
+ },
+ {
+  "section": "5.11",
+  "domain": 5,
+  "subdomain": "5B",
+  "topic": "Information System Attack Methods and Techniques",
+  "page_start": 498,
+  "page_end": 513,
+  "weight": 2.0
+ },
+ {
+  "section": "5.12",
+  "domain": 5,
+  "subdomain": "5B",
+  "topic": "Security Testing Tools and Techniques",
+  "page_start": 513,
+  "page_end": 524,
+  "weight": 1.67
+ },
+ {
+  "section": "5.13",
+  "domain": 5,
+  "subdomain": "5B",
+  "topic": "Security Monitoring Logs, Tools and Techniques",
+  "page_start": 524,
+  "page_end": 532,
+  "weight": 1.67
+ },
+ {
+  "section": "5.14",
+  "domain": 5,
+  "subdomain": "5B",
+  "topic": "Security Incident Response Management",
+  "page_start": 532,
+  "page_end": 537,
+  "weight": 1.17
+ },
+ {
+  "section": "5.15",
+  "domain": 5,
+  "subdomain": "5B",
+  "topic": "Evidence Collection and Forensics",
+  "page_start": 537,
+  "page_end": 543,
+  "weight": 1.33
+ }
+]
